@@ -1,0 +1,29 @@
+workflow:
+  rules:
+    - if: $CI_MERGE_REQUEST_ID
+      when: always
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      when: always
+    - when: always
+      #- when: never
+linty:
+  image:
+    name: lintyservices/linty-scanner:4.1.0
+    pull_policy: "if-not-present"
+  variables:
+    SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar"
+  cache:
+    key: "${CI_JOB_NAME}"
+    paths:
+      - .sonar/cache
+  script:
+    - sonar-scanner -Dsonar.qualitygate.wait=false -Dproject.settings=.linty-conf/linty-project.properties
+    #- sonar-scanner -Dsonar.qualitygate.wait=true -X
+    #- sonar-scanner -Dsonar.qualitygate.wait=true -Dsonar.projectBaseDir=./workspaces/lint/
+    #- /opt/linty/tabbycad-linty-DAp-20240916.lic:/opt/licenses/yosyshq-license.txt
+  artifacts:
+    when: always
+    paths:
+      - .linty/bugfinder
+      - .linty/html_report
+      - .linty/report

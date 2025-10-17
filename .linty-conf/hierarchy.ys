@@ -1,0 +1,3 @@
+verific -set-warning VERI-1063
+verific -set-warning VHDL-1240
+hierarchy -top salsa2_core

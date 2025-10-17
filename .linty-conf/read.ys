@@ -1,0 +1,4 @@
+verific -set-warning VERI-1063
+verific -set-warning VHDL-1240
+verific -sv -lib i2c_slave_wb_master_arstb.sv
+verific -f -sv ./rtl.f

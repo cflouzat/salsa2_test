@@ -1,0 +1,21 @@
+# This file specifies ownership of the code for MR review purpose.
+# Documentation here https://docs.gitlab.com/ee/user/project/code_owners.html
+# Lines starting with a `#` will be ignored.
+# Rules defined later in the file take precedence over the rules defined before.
+# Files with a `#` can still be accessed by escaping the pound sign
+
+# Default match using wildcards:
+* @cflouzat @schevobb
+
+# Folders
+# Start the folder with `/` to match only from root of repo.
+# End folder with `/` to recursively match.
+# End folder with `/*` to match all files inside folder but not deeper.
+
+.gitlab/ @cflouzat
+
+src/bench @schevobb
+src/rtl @cflouzat
+
+
+

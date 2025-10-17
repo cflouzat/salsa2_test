@@ -1,0 +1,10 @@
+../rtl/salsa2_pkg.sv
+../rtl/com_core/main_ctrl/main_ctrl_pkg.sv
+../rtl/com_core/main_ctrl/ctrl_regs/main_ctrl_regs.sv
+../rtl/com_core/main_ctrl/slow_ctrl.sv
+../rtl/com_core/main_ctrl/main_ctrl.sv
+../rtl/com_core/com_core_pkg.sv
+../rtl/com_core/hssi/hssi.sv
+../rtl/com_core/hsso/hsso.sv
+../rtl/com_core/com_core.sv
+../rtl/salsa2_core.sv

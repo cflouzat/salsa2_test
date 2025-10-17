@@ -1,0 +1,14 @@
+# .gitattributes
+# Map file extensions to git filters
+
+# Set the default behavior, in case people don't have core.autocrlf set.
+* text=auto
+
+*.v filter=keywords
+*.V filter=keywords
+*.sv filter=keywords
+*.SV filter=keywords
+*.svh filter=keywords
+*.SVH filter=keywords
+*.vhd filter=keywords
+*.VHD filter=keywords
